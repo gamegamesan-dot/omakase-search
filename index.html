@@ -155,6 +155,11 @@ tr:last-child th,tr:last-child td{border-bottom:0}
 .shots .plat{position:absolute;top:8px;right:12px;font-size:15px;line-height:1;color:#222}
 .shots img{display:block;width:100%;aspect-ratio:3/1;object-fit:contain;border:1px solid var(--line);border-radius:6px;background:#fff}
 .shots-cap{font-weight:700;font-size:16px}
+.shots.stats .stat{display:flex;flex-direction:column;gap:6px;padding:16px 18px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.shots.stats .stat-plat{font-size:14px;color:#555}
+.shots.stats .stat-num{font-size:20px;font-weight:700;line-height:1.3}
+.stat-note{font-size:13px;color:#666;margin-top:8px}
+@media (max-width:640px){.shots.stats{grid-template-columns:1fr}.shots.stats .stat{flex-direction:row;justify-content:space-between;align-items:baseline;padding:12px 14px}.shots.stats .stat-num{font-size:17px}}
 .shots{margin-top:12px}
 .ph{border:2px dashed var(--line);border-radius:6px;min-height:120px;display:grid;place-items:center;text-align:center;color:var(--mute);font-size:13px;padding:10px}
 .todo{color:var(--stamp);font-weight:700}
@@ -381,18 +386,19 @@ footer dt{white-space:nowrap} footer dd{margin:0}
 
 <section class="wrap" id="owner" style="padding-top:0">
   <p class="shots-cap">運営者の販売実績（2026年11月現在）</p>
-  <div class="shots">
-    <figure><img src="img/amazon_l.jpg" alt="Amazon の販売元の表示（6,197件の評価。ストア名は隠しています）" loading="lazy"><span class="plat">Amazon</span></figure>
-    <figure><img src="img/mercari_l.jpg" alt="メルカリのマイページ（評価 7,127。名前は隠しています）" loading="lazy"><span class="plat">メルカリ</span></figure>
-    <figure><img src="img/ebay_l.jpg" alt="eBay のストアの表示（良い評価 98%・16.32万点を販売済み。ストア名は隠しています）" loading="lazy"><span class="plat">eBay</span></figure>
+  <div class="shots stats">
+    <div class="stat"><span class="stat-plat">eBay</span><span class="stat-num">評価 5万件以上</span></div>
+    <div class="stat"><span class="stat-plat">Amazon</span><span class="stat-num">評価 6千件以上</span></div>
+    <div class="stat"><span class="stat-plat">メルカリ</span><span class="stat-num">評価 7千件以上</span></div>
   </div>
+  <p class="stat-note">アカウント名は伏せています。</p>
 </section>
 
 <section class="wrap">
   <p class="eyebrow">よくある質問</p>
   <h2>ご質問</h2>
   <details><summary>物販の経験がなくても参加できますか</summary><p>参加できます。カードの読み方は Discord の「はじめに」にまとめてあり、質問用のチャンネルもあります。メルカリやヤフオクのアカウントがあれば始められます。Amazon で売る場合は、出品用アカウントをご自身でご用意ください。</p></details>
-  <details><summary>どこで売ればよいですか</summary><p>メルカリ・ヤフオク・Amazon など、ご自身の販路で自由に販売していただけます。数点ずつ売るならメルカリやヤフオクが手軽です。カードには、メルカリで売った場合の手残りと、Amazon で売った場合の粗利の両方を出しています。海外で人気のゲームやホビーは、eBay で国内より高く売れることもあります（運営者は eBay で16万点以上を販売しています）。</p></details>
+  <details><summary>どこで売ればよいですか</summary><p>メルカリ・ヤフオク・Amazon など、ご自身の販路で自由に販売していただけます。数点ずつ売るならメルカリやヤフオクが手軽です。カードには、メルカリで売った場合の手残りと、Amazon で売った場合の粗利の両方を出しています。海外で人気のゲームやホビーは、eBay で国内より高く売れることもあります（運営者は eBay で評価5万件以上の実績があります）。</p></details>
   <details><summary>毎日リストは届きますか</summary><p>新しい商品が入ったときにお届けします。新しい商品がない日は配信がありません。</p></details>
   <details><summary>途中で解約やプランの変更はできますか</summary><p>できます。月の途中で解約した場合の扱いは、会員規約をご確認ください。</p></details>
   <details><summary>個別の相談はできますか</summary><p>Discord の「お問い合わせ」から、スタッフとあなただけが見られる窓口を作れます。ご注文に関することはこちらでお受けします。</p></details>
