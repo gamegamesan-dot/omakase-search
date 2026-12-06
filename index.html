@@ -206,6 +206,13 @@ footer dt{white-space:nowrap} footer dd{margin:0}
   .marks div{grid-template-columns:1fr;gap:2px}
 }
 @media (prefers-reduced-motion:no-preference){ .btn{transition:filter .15s} }
+.demos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
+.demos figure{margin:0;min-width:0}
+.demos video{display:block;width:100%;aspect-ratio:16/9;border-radius:6px;background:#0F1724}
+.demos figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.demos figcaption b{color:var(--ink);font-size:16px;display:block}
+.apply .sub{display:inline-block;margin-top:12px;margin-left:4px;font-size:14px;color:var(--ink);font-weight:700}
+@media (max-width:760px){.demos{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -224,7 +231,7 @@ footer dt{white-space:nowrap} footer dd{margin:0}
       <p class="lead">Omakase Search は、メルカリやヤフオクで売ると利益が出る商品を、こちらで探して、安くお譲りする会員サービスです。あなたは、スマホに届くリストから選んで買い、届いた商品を出品するだけ。<b>売れた値段と買った値段の差</b>が、あなたの利益になります。</p>
       <div class="cta-row">
         <a class="btn" href="#apply">まずは無料で見てみる</a>
-        <span class="cta-note">毎日10点を無料で公開・会費0円（公開の準備中）</span>
+        <span class="cta-note">毎日10点を無料で公開・会費0円</span>
       </div>
     </div>
 
@@ -292,6 +299,22 @@ footer dt{white-space:nowrap} footer dd{margin:0}
   </div>
 </section>
 
+<section class="wrap" id="demo" style="padding-top:0">
+  <p class="eyebrow">実際の画面</p>
+  <h2>申し込みから購入まで、実際の画面で見られます</h2>
+  <p class="lead">Discord と会員ストアの本物の画面を録画しました。商品名・値段・会員の名前はぼかしています。どちらもお支払いの手前までです（音なし）。</p>
+  <div class="demos">
+    <figure>
+      <video src="video/flow-apply.mp4" poster="video/flow-apply.jpg" controls muted playsinline preload="none" aria-label="申し込みの流れの動画（54秒・音なし）"></video>
+      <figcaption><b>申し込みの流れ（54秒）</b>Discord に参加 → #はじめに → 無料モニター／有料プランを選ぶ → お支払い</figcaption>
+    </figure>
+    <figure>
+      <video src="video/flow-buy.mp4" poster="video/flow-buy.jpg" controls muted playsinline preload="none" aria-label="商品購入の流れの動画（31秒・音なし）"></video>
+      <figcaption><b>商品購入の流れ（31秒）</b>新着の一覧 → 商品カード → 会員ストア → お支払い</figcaption>
+    </figure>
+  </div>
+</section>
+
 <section class="wrap" style="padding-top:0">
   <p class="eyebrow">買うかどうかの目安</p>
   <h2>未経験でも判断できるよう、カードに目安をのせています</h2>
@@ -351,20 +374,22 @@ footer dt{white-space:nowrap} footer dd{margin:0}
 <section class="band" id="apply">
   <div class="wrap monitor">
     <div>
-      <p class="eyebrow">無料で試す（公開の準備中）</p>
+      <p class="eyebrow">無料で試す</p>
       <h2>まずは無料で、どんな商品が届くか見てください</h2>
       <p class="lead">会費をお支払いいただく前に、2つの段階で中身を確かめられます。</p>
       <ul>
         <li><b>無料</b>：Discord に参加すると、会員用の商品から毎日10点を無料でご覧いただけます（購入はできません）</li>
-        <li><b>モニター</b>：運営に DM で「モニター希望」と送ると、3日間すべての商品をご覧いただけます（購入はできません・お一人1回）</li>
-        <li><b>有料プラン</b>：ご購入は有料プランから。モニターのあとに始める方は、ライトの最初の1か月が半額になります</li>
+        <li><b>モニター</b>：X（@omakase_bottsun）の DM で「モニター希望」と送ってください。届いた合言葉を Discord の「#はじめに」で入れると、72時間すべての商品をご覧いただけます（購入はできません・お一人1回・アカウントの状況などにより、お受けできない場合があります）</li>
+        <li><b>有料プラン</b>：Discord の「#はじめに」にある「有料プランに申し込む」から。モニターのあとに始める方は、ライトの最初の1か月が半額になります</li>
       </ul>
     </div>
     <div class="apply">
-      <h3>無料の公開は準備中です</h3>
-      <p>Discord の参加リンクは、公開に合わせてこのページと X（@omakase_bottsun）でお知らせします。</p>
+      <h3>Discord に参加する（無料）</h3>
+      <p>参加すると、使い方は「#はじめに」にまとまっています。会費は、有料プランを申し込むまでかかりません。</p>
       <p>会員さんからのご紹介も受け付けています。ご紹介の方は、紹介者のお名前をお知らせください。</p>
-      <a class="btn" href="https://x.com/omakase_bottsun" target="_blank" rel="noopener">X でお知らせを受け取る</a>
+      <a class="btn" href="https://discord.gg/ut6Z5Gk5TQ" target="_blank" rel="noopener">Discord に参加する</a><br>
+      <a class="sub" href="https://x.com/omakase_bottsun" target="_blank" rel="noopener">モニター希望は X の DM へ →</a><br>
+      <a class="sub" href="#demo">申し込みの流れを動画で見る ↑</a>
     </div>
   </div>
 </section>
