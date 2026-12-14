@@ -15,17 +15,17 @@
 /* レイアウト：仕入れ伝票の紙面。左に見出し、右に「商品カード」の実物見本。以降は1カラムの帯を重ねる。 */
 :root{
   --paper:#F2F4EF; --sheet:#FFFFFF; --ink:#16233F; --mute:#5A6478; --line:#C9D0D8;
-  --stamp:#C8372D; --gain:#1F7A4D; --band:#16233F; --band-fg:#F2F4EF; --band-mute:#B5BECD;
+  --stamp:#C8372D; --gain:#1F7A4D; --band:#16233F; --band-fg:#F2F4EF; --band-mute:#B5BECD; --lite:#E4E9EF;
   --f-display:"Dela Gothic One","Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
   --f-body:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
   --f-data:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
   --paper:#0F1626; --sheet:#18213A; --ink:#E8ECF2; --mute:#9AA6BA; --line:#2C3856;
-  --stamp:#F0685C; --gain:#5CC492; --band:#0A0F1C; --band-fg:#E8ECF2; --band-mute:#8D99AE; color-scheme:dark } }
+  --stamp:#F0685C; --gain:#5CC492; --band:#0A0F1C; --band-fg:#E8ECF2; --band-mute:#8D99AE; --lite:#141D33; color-scheme:dark } }
 :root[data-theme="dark"]{
   --paper:#0F1626; --sheet:#18213A; --ink:#E8ECF2; --mute:#9AA6BA; --line:#2C3856;
-  --stamp:#F0685C; --gain:#5CC492; --band:#0A0F1C; --band-fg:#E8ECF2; --band-mute:#8D99AE; color-scheme:dark }
+  --stamp:#F0685C; --gain:#5CC492; --band:#0A0F1C; --band-fg:#E8ECF2; --band-mute:#8D99AE; --lite:#141D33; color-scheme:dark }
 
 body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.85}
 .wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
@@ -181,6 +181,7 @@ tr:last-child th,tr:last-child td{border-bottom:0}
 .band .fine{color:var(--band-mute)}
 
 /* リストから仕入れた品の販売結果 */
+.lite{background:var(--lite)}
 .res-sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
 .res-sum div{background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:12px 14px}
 .res-sum span{display:block;font-size:12px;color:var(--mute)}
@@ -289,26 +290,8 @@ footer dt{white-space:nowrap} footer dd{margin:0}
 </section>
 
 
-<section class="band" id="cases">
+<section class="lite" id="results">
   <div class="wrap">
-    <p class="eyebrow">販売の実例</p>
-    <h2>仕入れた1点ものが、メルカリでいくらで売れたか</h2>
-    <p class="lead">このような1点ものは、普段の仕入先で見つけ次第、会員専用ストアに順次出品していきます。どれも1点きりの早い者勝ちです。</p>
-    <div class="cases">
-      <div class="case"><div class="pics"><img src="img/br.jpg" alt="ブルーリフレクション メモリアル CD コレクション（売れたときの出品写真）" loading="lazy"><img src="img/br_tag.jpg" alt="仕入れたときの値札（¥12,800）" loading="lazy"></div><p class="cap">右：仕入れたときの値札</p><h3>ブルーリフレクション メモリアル CD コレクション</h3><p class="cond">中古・目立った傷や汚れなし</p><dl><dt>仕入れ値</dt><dd>¥12,800</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥29,800</dd><dt>メルカリの手数料（10%）</dt><dd>−¥2,980</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥14,020</dd></dl></div>
-      <div class="case"><img src="img/yokai.jpg" alt="妖怪ウォッチ DX 妖怪ウォッチ タイプ零式 ほか 3点セット（売れたときの出品写真）" loading="lazy"><h3>妖怪ウォッチ DX 妖怪ウォッチ タイプ零式 ほか 3点セット</h3><p class="cond">中古・ジャンク扱い</p><dl><dt>仕入れ値</dt><dd>¥1,500</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥16,000</dd><dt>メルカリの手数料（10%）</dt><dd>−¥1,600</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥12,900</dd></dl></div>
-      <div class="case"><img src="img/mgs.jpg" alt="ホットトイズ メタルギアソリッド3 ネイキッドスネーク（売れたときの出品写真）" loading="lazy"><h3>ホットトイズ メタルギアソリッド3 ネイキッドスネーク</h3><p class="cond">中古・傷や汚れあり</p><dl><dt>仕入れ値</dt><dd>¥10,000</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥25,000</dd><dt>メルカリの手数料（10%）</dt><dd>−¥2,500</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥12,500</dd></dl></div>
-      <div class="case"><img src="img/ebel.jpg" alt="シュヴァルツェスマーケン バラライカ エーベルバッハ機 プラモデル（売れたときの出品写真）" loading="lazy"><h3>シュヴァルツェスマーケン バラライカ エーベルバッハ機 プラモデル</h3><p class="cond">中古・内箱なし</p><dl><dt>仕入れ値</dt><dd>¥1,000</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥12,000</dd><dt>メルカリの手数料（10%）</dt><dd>−¥1,200</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥9,800</dd></dl></div>
-      <div class="case"><img src="img/gran.jpg" alt="ヴァリアブルアクション 魔動王グランゾート 3体セット（売れたときの出品写真）" loading="lazy"><h3>ヴァリアブルアクション 魔動王グランゾート 3体セット</h3><p class="cond">中古・目立った傷や汚れなし</p><dl><dt>仕入れ値</dt><dd>¥17,000</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥29,000</dd><dt>メルカリの手数料（10%）</dt><dd>−¥2,900</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥9,100</dd></dl></div>
-      <div class="case"><img src="img/cat.jpg" alt="リボルテック クイーンズブレイド 武器屋カトレア（売れたときの出品写真）" loading="lazy"><h3>リボルテック クイーンズブレイド 武器屋カトレア</h3><p class="cond">中古・傷や汚れあり</p><dl><dt>仕入れ値</dt><dd>¥3,000</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥13,000</dd><dt>メルカリの手数料（10%）</dt><dd>−¥1,300</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥8,700</dd></dl></div>
-      <div class="case"><img src="img/hsf.jpg" alt="ハイスクール・フリート 完全生産限定版 全巻セット 収納Box付 Blu-ray（売れたときの出品写真）" loading="lazy"><h3>ハイスクール・フリート 完全生産限定版 Blu-ray 全巻セット（収納Box付）</h3><p class="cond">中古・目立った傷や汚れなし</p><dl><dt>仕入れ値</dt><dd>¥4,000</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥12,000</dd><dt>メルカリの手数料（10%）</dt><dd>−¥1,200</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥6,800</dd></dl></div>
-      <div class="case"><img src="img/korg.jpg" alt="KORG ZED-6FX アナログミキサー（売れたときの出品写真）" loading="lazy"><h3>KORG ZED-6FX アナログミキサー</h3><p class="cond">中古・やや傷や汚れあり</p><dl><dt>仕入れ値</dt><dd>¥7,980</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥15,500</dd><dt>メルカリの手数料（10%）</dt><dd>−¥1,550</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥5,970</dd></dl></div>
-    </div>
-    <p class="fine">運営者自身がメルカリで売った中古品の一例です（差額は、売れた値段からメルカリの手数料10%と仕入れ値を引いた額で、送料と梱包代は含めていません）。すべての商品が同じように売れるわけではなく、利益を保証するものではありません。</p>
-  </div>
-</section>
-
-<section class="wrap" id="results">
   <div>
     <p class="eyebrow">リストから仕入れた品の販売結果</p>
     <h2>リストから仕入れた品が、Amazon でどうなったか</h2>
@@ -332,7 +315,27 @@ footer dt{white-space:nowrap} footer dd{margin:0}
     <div class="cases">
       <div class="case"><div class="pic"><img src="img/res07.jpg" alt="S.H.Figuarts マイティ・ソー（ジェーン・フォスター）（商品写真）" loading="lazy"><span class="sold" aria-label="売れた個数 1個"><b>SOLD</b></span></div><h3>S.H.Figuarts マイティ・ソー（ジェーン・フォスター）</h3><p class="cond"><span class="nw">新品・フィギュア</span> ／ <span class="nw">11/06 仕入れ → 12/11 売れた</span> ／ <span class="nw">Amazon で1個</span></p><dl><dt>仕入れ値</dt><dd>¥5,376</dd><dt>売れた値段（1個あたり）</dt><dd>¥5,932</dd><dt>手数料（販売＋FBA）</dt><dd>−¥1,085</dd><dt>差額（送料・梱包は別）</dt><dd class="loss">−¥529</dd></dl></div><div class="case"><div class="pic"><img src="img/res08.jpg" alt="スチーム・ハーツ＆アドヴァンスト ヴァリアブル・ジオ サターントリビュート（商品写真）" loading="lazy"><span class="sold" aria-label="売れた個数 2個"><b>SOLD ×2</b></span></div><h3>スチーム・ハーツ＆アドヴァンスト ヴァリアブル・ジオ サターントリビュート</h3><p class="cond"><span class="nw">新品・Switch</span> ／ <span class="nw">11/24 仕入れ → 12/05 売れた</span> ／ <span class="nw">Amazon で2個</span></p><dl><dt>仕入れ値</dt><dd>¥2,423</dd><dt>売れた値段（1個あたり）</dt><dd>¥2,808</dd><dt>手数料（販売＋FBA）</dt><dd>−¥764</dd><dt>差額（送料・梱包は別）</dt><dd class="loss">−¥379</dd></dl></div>
     </div>
-    <p class="res-fine">差額は、売れた値段（何個も売れた品は1個あたりの平均）から Amazon の手数料（販売手数料＋FBA 手数料）と仕入れ値を引いた額で、送料（FBA 倉庫への納品）と梱包代は含めていません。手数料は Amazon の手数料の見積もりで計算しています。仕入れ値は、リストに載っていた品はリストの値段、載っていなかった品は会員ストアと同じ決まりで出した値段です。発送前の注文と取り消された注文は入れていません。差額の合計は、1個あたりの差額に売れた個数をかけて足した額です。すべての商品が同じように売れるわけではなく、利益を保証するものではありません。</p>
+    <p class="res-fine">差額は、売れた値段（何個も売れた品は1個あたりの平均）から、Amazon の手数料（販売手数料＋FBA 手数料の見積もり）と仕入れ値を引いた額です。FBA 倉庫への送料と梱包代は含みません。仕入れ値は、リストに載っていた品はリストの値段、それ以外は会員ストアと同じ決まりで出した値段です。発送前と取り消しの注文は除いています。結果は一例で、利益を保証するものではありません。</p>
+  </div>
+  </div>
+</section>
+
+<section class="band" id="cases">
+  <div class="wrap">
+    <p class="eyebrow">販売の実例</p>
+    <h2>仕入れた1点ものが、メルカリでいくらで売れたか</h2>
+    <p class="lead">このような1点ものは、普段の仕入先で見つけ次第、会員専用ストアに順次出品していきます。どれも1点きりの早い者勝ちです。</p>
+    <div class="cases">
+      <div class="case"><div class="pics"><img src="img/br.jpg" alt="ブルーリフレクション メモリアル CD コレクション（売れたときの出品写真）" loading="lazy"><img src="img/br_tag.jpg" alt="仕入れたときの値札（¥12,800）" loading="lazy"></div><p class="cap">右：仕入れたときの値札</p><h3>ブルーリフレクション メモリアル CD コレクション</h3><p class="cond">中古・目立った傷や汚れなし</p><dl><dt>仕入れ値</dt><dd>¥12,800</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥29,800</dd><dt>メルカリの手数料（10%）</dt><dd>−¥2,980</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥14,020</dd></dl></div>
+      <div class="case"><img src="img/yokai.jpg" alt="妖怪ウォッチ DX 妖怪ウォッチ タイプ零式 ほか 3点セット（売れたときの出品写真）" loading="lazy"><h3>妖怪ウォッチ DX 妖怪ウォッチ タイプ零式 ほか 3点セット</h3><p class="cond">中古・ジャンク扱い</p><dl><dt>仕入れ値</dt><dd>¥1,500</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥16,000</dd><dt>メルカリの手数料（10%）</dt><dd>−¥1,600</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥12,900</dd></dl></div>
+      <div class="case"><img src="img/mgs.jpg" alt="ホットトイズ メタルギアソリッド3 ネイキッドスネーク（売れたときの出品写真）" loading="lazy"><h3>ホットトイズ メタルギアソリッド3 ネイキッドスネーク</h3><p class="cond">中古・傷や汚れあり</p><dl><dt>仕入れ値</dt><dd>¥10,000</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥25,000</dd><dt>メルカリの手数料（10%）</dt><dd>−¥2,500</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥12,500</dd></dl></div>
+      <div class="case"><img src="img/ebel.jpg" alt="シュヴァルツェスマーケン バラライカ エーベルバッハ機 プラモデル（売れたときの出品写真）" loading="lazy"><h3>シュヴァルツェスマーケン バラライカ エーベルバッハ機 プラモデル</h3><p class="cond">中古・内箱なし</p><dl><dt>仕入れ値</dt><dd>¥1,000</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥12,000</dd><dt>メルカリの手数料（10%）</dt><dd>−¥1,200</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥9,800</dd></dl></div>
+      <div class="case"><img src="img/gran.jpg" alt="ヴァリアブルアクション 魔動王グランゾート 3体セット（売れたときの出品写真）" loading="lazy"><h3>ヴァリアブルアクション 魔動王グランゾート 3体セット</h3><p class="cond">中古・目立った傷や汚れなし</p><dl><dt>仕入れ値</dt><dd>¥17,000</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥29,000</dd><dt>メルカリの手数料（10%）</dt><dd>−¥2,900</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥9,100</dd></dl></div>
+      <div class="case"><img src="img/cat.jpg" alt="リボルテック クイーンズブレイド 武器屋カトレア（売れたときの出品写真）" loading="lazy"><h3>リボルテック クイーンズブレイド 武器屋カトレア</h3><p class="cond">中古・傷や汚れあり</p><dl><dt>仕入れ値</dt><dd>¥3,000</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥13,000</dd><dt>メルカリの手数料（10%）</dt><dd>−¥1,300</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥8,700</dd></dl></div>
+      <div class="case"><img src="img/hsf.jpg" alt="ハイスクール・フリート 完全生産限定版 全巻セット 収納Box付 Blu-ray（売れたときの出品写真）" loading="lazy"><h3>ハイスクール・フリート 完全生産限定版 Blu-ray 全巻セット（収納Box付）</h3><p class="cond">中古・目立った傷や汚れなし</p><dl><dt>仕入れ値</dt><dd>¥4,000</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥12,000</dd><dt>メルカリの手数料（10%）</dt><dd>−¥1,200</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥6,800</dd></dl></div>
+      <div class="case"><img src="img/korg.jpg" alt="KORG ZED-6FX アナログミキサー（売れたときの出品写真）" loading="lazy"><h3>KORG ZED-6FX アナログミキサー</h3><p class="cond">中古・やや傷や汚れあり</p><dl><dt>仕入れ値</dt><dd>¥7,980</dd><dt>売れた値段（メルカリ・送料込み）</dt><dd>¥15,500</dd><dt>メルカリの手数料（10%）</dt><dd>−¥1,550</dd><dt>差額（送料・梱包は別）</dt><dd class="gain">¥5,970</dd></dl></div>
+    </div>
+    <p class="fine">運営者自身がメルカリで売った中古品の一例です（差額は、売れた値段からメルカリの手数料10%と仕入れ値を引いた額で、送料と梱包代は含めていません）。すべての商品が同じように売れるわけではなく、利益を保証するものではありません。</p>
   </div>
 </section>
 
