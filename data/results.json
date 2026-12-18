@@ -1,0 +1,109 @@
+{
+ "asOf": "2026-12-14",
+ "items": [
+  {
+   "img": "img/res01.jpg",
+   "name": "S.H.Figuarts シャン・チー",
+   "kind": "新品・フィギュア",
+   "bought": "11/24",
+   "sold": "12/11",
+   "last": "2026-12-11",
+   "where": "Amazon",
+   "units": 1,
+   "buy": 3608,
+   "sell": 7500,
+   "fee": 1278
+  },
+  {
+   "img": "img/res02.jpg",
+   "name": "マリオカート ワールド ぬいぐるみ ヨッシー（MKW02）",
+   "kind": "新品・ぬいぐるみ",
+   "bought": "11/27",
+   "sold": "12/05・12/11",
+   "last": "2026-12-11",
+   "where": "Amazon",
+   "units": 2,
+   "buy": 3745,
+   "sell": 5838,
+   "fee": 1141
+  },
+  {
+   "img": "img/res03.jpg",
+   "name": "ゼルダの伝説 夢をみる島",
+   "kind": "新品・Switch",
+   "bought": "11/27",
+   "sold": "12/14",
+   "last": "2026-12-14",
+   "where": "Amazon",
+   "units": 1,
+   "buy": 5707,
+   "sell": 8040,
+   "fee": 1650
+  },
+  {
+   "img": "img/res04.jpg",
+   "name": "ENDER LILIES",
+   "kind": "新品・Switch",
+   "bought": "11/27",
+   "sold": "12/08・12/12",
+   "last": "2026-12-12",
+   "where": "Amazon",
+   "units": 2,
+   "buy": 3401,
+   "sell": 5428,
+   "fee": 1271
+  },
+  {
+   "img": "img/res05.jpg",
+   "name": "MARVEL Cosmic Invasion DELUXE EDITION",
+   "kind": "新品・Switch 2",
+   "bought": "11/06",
+   "sold": "11/30〜12/13",
+   "last": "2026-12-13",
+   "where": "Amazon",
+   "units": 3,
+   "buy": 5889,
+   "sell": 7576,
+   "fee": 1683
+  },
+  {
+   "img": "img/res06.jpg",
+   "name": "ねんどろいど 推しの子 黒川あかね",
+   "kind": "新品・フィギュア",
+   "bought": "11/06",
+   "sold": "11/13・11/30",
+   "last": "2026-11-30",
+   "where": "Amazon",
+   "units": 2,
+   "buy": 5712,
+   "sell": 7000,
+   "fee": 1226
+  },
+  {
+   "img": "img/res07.jpg",
+   "name": "S.H.Figuarts マイティ・ソー（ジェーン・フォスター）",
+   "kind": "新品・フィギュア",
+   "bought": "11/06",
+   "sold": "12/11",
+   "last": "2026-12-11",
+   "where": "Amazon",
+   "units": 1,
+   "buy": 5376,
+   "sell": 5932,
+   "fee": 1085
+  },
+  {
+   "img": "img/res08.jpg",
+   "name": "スチーム・ハーツ＆アドヴァンスト ヴァリアブル・ジオ サターントリビュート",
+   "kind": "新品・Switch",
+   "bought": "11/24",
+   "sold": "12/05",
+   "last": "2026-12-05",
+   "where": "Amazon",
+   "units": 2,
+   "buy": 2423,
+   "sell": 2808,
+   "fee": 764
+  }
+ ]
+}

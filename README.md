@@ -13,12 +13,15 @@ Omakase Search（サーチ不要せどり）の紹介ページです。
 | `favicon.svg`・`apple-touch-icon.png` | ブラウザのタブやホーム画面に出るアイコン |
 | `sitemap.xml` | 検索エンジンに渡すページの一覧（`tools/build.js` が更新日を書きます） |
 | `google….html` | Google Search Console の確認用。消すと確認が外れます |
+| `data/results.json` | 「販売結果」の元の数字（品ごとの仕入れ値・売れた値段・手数料・個数・日付） |
+| `tools/results.js` | 「販売結果」の欄を `data/results.json` から作り直します（黒字4・微妙2・赤字2 を見せ、古い品は畳む） |
 | `tools/build.js` | 検索・AI 向けの部分を、本文から作り直します |
 | `tools/check.js` | 公開前の点検 |
 
 ## 文や数字を直したとき
 
 ```
+node tools/results.js # 販売結果の欄を data/results.json から作り直す（品を足したとき）
 node tools/build.js   # 構造化データ・見出しの書体・sitemap を本文に合わせる
 node tools/check.js   # 点検（OK と出れば公開してよい状態）
 ```
